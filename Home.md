@@ -4,3 +4,8 @@ After successful installation of Node.Js
 I have checked my Node and npm version in command prompt.
 
 ![Screenshot (49)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/794db411-b855-4b27-b793-b3c9d400933d)
+
+Started my first work by printing the Hello World program in Node.js
+
+![Screenshot (50)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/54d61c1d-ca08-43b9-95e6-dee5a830f4c5)
+
