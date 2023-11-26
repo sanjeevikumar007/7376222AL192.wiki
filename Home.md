@@ -9,3 +9,8 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (50)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/54d61c1d-ca08-43b9-95e6-dee5a830f4c5)
 
+3) Successfully installed ng.
+
+![Screenshot (51)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/4c77766d-e490-4a1d-8bd0-7c5e23562bf6)
+
+
