@@ -49,6 +49,10 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (71)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/ef42ba20-7e35-4eb5-b91f-70d8a2fbddd8)
 
+13)Updated data in Mongodb.
+
+![Screenshot (72)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/5487a30a-850d-45ce-a5c8-3cca8eade8e0)
+
 
 
 
