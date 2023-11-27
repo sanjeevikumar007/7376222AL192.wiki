@@ -17,15 +17,15 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (53)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/c0aeab45-855b-4770-a2c1-5a3e830e3705)
 
-5)Express page
+5) Express page
 
 ![Screenshot (54)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/14c0c8e9-0f6a-4589-9d86-34fd7c54a3ad)
 
-6)Installed mongodb
+6) Installed mongodb
 
 ![Screenshot (61)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/90ec8a4c-fc48-4e74-95ac-aa03550e9446)
 
-7)Inserted a data in the collection.
+7) Inserted a data in the collection.
 
 ![Screenshot (64)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/74edfd1e-9544-47b4-94ad-c17bc97d9e01)
 
