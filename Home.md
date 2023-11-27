@@ -41,6 +41,11 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (69)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/e88dc9fc-b8b9-4c00-a446-2d67b0f7666e)
 
+11)Connected the database with postman.
+
+![Screenshot (70)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/9bb8e56d-1f53-483f-bdc5-fb4f3fd6c6e8)
+
+
 
 
 
