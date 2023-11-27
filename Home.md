@@ -37,8 +37,9 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (67)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/81c231b1-51d4-4887-84f8-4fb1dff18031)
 
+10) Installed Postman.
 
-
+![Screenshot (69)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/e88dc9fc-b8b9-4c00-a446-2d67b0f7666e)
 
 
 
