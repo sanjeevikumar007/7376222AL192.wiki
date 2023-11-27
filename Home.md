@@ -33,7 +33,7 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (65)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/74827855-dd4f-46fa-a340-e9eae6f920a0)
 
-9)Finished server side work and connected with the Database.
+9) Finished server side work and connected with the Database.
 
 ![Screenshot (67)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/81c231b1-51d4-4887-84f8-4fb1dff18031)
 
@@ -41,15 +41,15 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (69)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/e88dc9fc-b8b9-4c00-a446-2d67b0f7666e)
 
-11)Connected the database with postman.
+11) Connected the database with postman.
 
 ![Screenshot (70)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/9bb8e56d-1f53-483f-bdc5-fb4f3fd6c6e8)
 
-12)Using post command pushed a data.
+12) Using post command pushed a data.
 
 ![Screenshot (71)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/ef42ba20-7e35-4eb5-b91f-70d8a2fbddd8)
 
-13)Updated data in Mongodb.
+13) Updated data in Mongodb.
 
 ![Screenshot (72)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/5487a30a-850d-45ce-a5c8-3cca8eade8e0)
 
