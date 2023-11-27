@@ -33,6 +33,13 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (65)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/74827855-dd4f-46fa-a340-e9eae6f920a0)
 
+9)Finished server side work and connected with the Database.
+
+![Screenshot (67)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/81c231b1-51d4-4887-84f8-4fb1dff18031)
+
+
+
+
 
 
 
