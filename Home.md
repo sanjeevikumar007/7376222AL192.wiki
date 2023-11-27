@@ -21,4 +21,8 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (54)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/14c0c8e9-0f6a-4589-9d86-34fd7c54a3ad)
 
+6)Installed mongodb
+
+![Screenshot (61)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/90ec8a4c-fc48-4e74-95ac-aa03550e9446)
+
 
