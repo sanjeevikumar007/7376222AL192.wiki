@@ -45,7 +45,9 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (70)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/9bb8e56d-1f53-483f-bdc5-fb4f3fd6c6e8)
 
+12)Using post command pushed a data.
 
+![Screenshot (71)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/ef42ba20-7e35-4eb5-b91f-70d8a2fbddd8)
 
 
 
