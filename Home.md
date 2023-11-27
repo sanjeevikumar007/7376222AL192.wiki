@@ -25,4 +25,10 @@ I have checked my Node and npm version in command prompt.
 
 ![Screenshot (61)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/90ec8a4c-fc48-4e74-95ac-aa03550e9446)
 
+7)Inserted a data in the collection.
+
+![Screenshot (64)](https://github.com/sanjeevikumar007/7376222AL192/assets/123717787/74edfd1e-9544-47b4-94ad-c17bc97d9e01)
+
+
+
 
